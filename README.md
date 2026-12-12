@@ -6,8 +6,7 @@
 
 # Memerist
 
-> NOTE: If you are a package maintainer/distributor or just want to build this from source,
-see [here.](BUILDING.md)
+A photo editor focused entirely on editing meme's.
 
 ## Installation
 
