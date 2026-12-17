@@ -76,6 +76,9 @@ meson compile -C build
 
 ## Submitting changes
 
+>IMPORTANT NOTE: Please use `//` for single-line comments and not a comment block(`/*..*/`).
+What kind of psychopath uses a comment block for a single-line comment. 
+
 - For larger changes, open an issue first so the approach can be discussed.
 - Keep pull requests focused: one change per PR.
 - Keep code readable and maintainable, and follow the style of the surrounding code.
