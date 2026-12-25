@@ -20,6 +20,18 @@ A photo editor focused entirely on editing meme's.
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/memerist.svg)](https://repology.org/project/memerist/versions)
 
+
+## Snaphot Builds
+
+<div align="start">
+<img src="data/icons/hicolor/scalable/apps/io.github.vani_tty1.memerist.Devel.svg" alt="nightly logo" width="128"/>
+</div>
+
+Snapshot build are available for download in the [Github Actions](https://github.com/vani-tty1/memerist/actions)
+page from the artifacts of the most recent successful run. Be reminded that this may be buggy is also prone
+to crashing.
+
+
 ## License
 
 [![Large GPLv3 logo with “Free as in Freedom”](https://www.gnu.org/graphics/gplv3-with-text-136x68.png)](http://www.gnu.org/licenses/gpl-3.0.en.html)
