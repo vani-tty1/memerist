@@ -142,7 +142,7 @@ meme_application_about_action (GSimpleAction *action,
         "/io/github/vani_tty1/memerist/io.github.vani_tty1.memerist.metainfo.xml",
         PACKAGE_VERSION
     );
-    adw_about_dialog_set_application_icon (ADW_ABOUT_DIALOG (dialog), "io.github.vani_tty1.memerist");
+    adw_about_dialog_set_application_icon (ADW_ABOUT_DIALOG (dialog), APP_ID);
     adw_about_dialog_set_version (ADW_ABOUT_DIALOG (dialog), PACKAGE_VERSION);
     adw_about_dialog_set_developers (ADW_ABOUT_DIALOG (dialog), developers);
     adw_about_dialog_set_designers (ADW_ABOUT_DIALOG (dialog), designers);

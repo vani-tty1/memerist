@@ -2,11 +2,11 @@
 Name=Memerist
 Comment=Create memes with custom text overlays
 Exec=memerist %U
-Icon=io.github.vani_tty1.memerist
+Icon=@APP_ID@
 Terminal=false
 Type=Application
 Categories=Graphics;Photography;
 MimeType=image/png;image/jpeg;image/webp;image/gif;image/bmp;image/tiff;image/avif;application/x-meme;
 Keywords=meme;image;text;caption;overlay;funny;
 StartupNotify=true
-StartupWMClass=io.github.vani_tty1.memerist
+StartupWMClass=@APP_ID@

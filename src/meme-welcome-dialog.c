@@ -1,3 +1,4 @@
+#include "config.h"
 #include <glib/gi18n.h>
 #include <adwaita.h>
 #include "meme-welcome-dialog.h"
@@ -12,7 +13,7 @@ typedef struct {
 
 static const WelcomePage welcome_pages[] = {
     {
-        "io.github.vani_tty1.memerist", NULL, 160,
+        APP_ID, NULL, 160,
         N_("Welcome to Memerist"),
         N_("Create and edit memes quickly, right on your desktop or your phone."),
     },

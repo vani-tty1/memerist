@@ -1,6 +1,14 @@
-desktop_file = i18n.merge_file(
+app_id_substitution = configuration_data({'APP_ID': app_id})
+
+desktop_file_template = configure_file(
   input: 'io.github.vani_tty1.memerist.desktop.in',
-  output: 'io.github.vani_tty1.memerist.desktop',
+  output: '@0@.desktop.in'.format(app_id),
+  configuration: app_id_substitution,
+)
+
+desktop_file = i18n.merge_file(
+  input: desktop_file_template,
+  output: '@0@.desktop'.format(app_id),
   type: 'desktop',
   po_dir: '../po',
   install: true,
