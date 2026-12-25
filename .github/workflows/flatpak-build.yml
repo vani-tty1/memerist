@@ -20,6 +20,7 @@ jobs:
       - name: Run flatpak-builder-lint
         run: |
           flatpak-builder-lint --gha-format manifest build-aux/io.github.vani_tty1.memerist.yml
+          flatpak-builder-lint --gha-format manifest build-aux/io.github.vani_tty1.memerist.Devel.yml
 
   flatpak:
     name: "Flatpak"
@@ -42,7 +43,7 @@ jobs:
     - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
       with:
         bundle: memerist.flatpak
-        manifest-path: build-aux/io.github.vani_tty1.memerist.yml
+        manifest-path: build-aux/io.github.vani_tty1.memerist.Devel.yml
         cache-key: flatpak-builder-${{ github.sha }}
         arch: ${{ matrix.variant.arch }}
         run-tests: true
