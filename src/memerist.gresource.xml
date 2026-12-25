@@ -41,5 +41,8 @@
     <file>screenshot/filters.png</file>
     <file>screenshot/export.png</file>
   </gresource>
+  <gresource prefix="/io/github/vani_tty1/memerist/icons/scalable/apps">
+    <file preprocess="xml-stripblanks" alias="io.github.vani_tty1.bitrate.svg">../data/icons/io.github.vani_tty1.bitrate.svg</file>
+  </gresource>
 </gresources>
 
